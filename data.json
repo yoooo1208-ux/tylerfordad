@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-18 16:29:36",
+  "update_time": "2026-12-18 21:41:24",
   "twse_date": "2026/12/18",
   "tpex_date": "2026/12/18",
   "data": [
@@ -121,6 +121,19 @@
       "odd_trades": 5
     },
     {
+      "code": "2884",
+      "name": "玉山金",
+      "market": "上市",
+      "close": 38.0,
+      "avg_value": 278646.0307860262,
+      "avg_lots_per_trade": 7.33,
+      "change_pct": 0.13,
+      "reg_trades": 9160,
+      "reg_vol_lots": 67168.36,
+      "odd_vol_lots": 153.81,
+      "odd_trades": 2008
+    },
+    {
       "code": "2883",
       "name": "凱基金",
       "market": "上市",
@@ -132,19 +145,6 @@
       "reg_vol_lots": 74281.82,
       "odd_vol_lots": 140.24,
       "odd_trades": 1736
-    },
-    {
-      "code": "2884",
-      "name": "玉山金",
-      "market": "上市",
-      "close": 38.0,
-      "avg_value": 276996.1395348837,
-      "avg_lots_per_trade": 7.29,
-      "change_pct": 0.13,
-      "reg_trades": 9159,
-      "reg_vol_lots": 66763.36,
-      "odd_vol_lots": 153.81,
-      "odd_trades": 2008
     },
     {
       "code": "4584",
@@ -177,11 +177,11 @@
       "name": "中信金",
       "market": "上市",
       "close": 52.8,
-      "avg_value": 352334.8265336275,
-      "avg_lots_per_trade": 6.67,
+      "avg_value": 352977.4787934607,
+      "avg_lots_per_trade": 6.69,
       "change_pct": -3.3,
-      "reg_trades": 52115,
-      "reg_vol_lots": 347763.82,
+      "reg_trades": 52116,
+      "reg_vol_lots": 348404.82,
       "odd_vol_lots": 1183.03,
       "odd_trades": 14307
     },
@@ -199,6 +199,19 @@
       "odd_trades": 373
     },
     {
+      "code": "2615",
+      "name": "萬海",
+      "market": "上市",
+      "close": 98.5,
+      "avg_value": 641337.2182119206,
+      "avg_lots_per_trade": 6.51,
+      "change_pct": -0.91,
+      "reg_trades": 4530,
+      "reg_vol_lots": 29495.0,
+      "odd_vol_lots": 41.99,
+      "odd_trades": 1681
+    },
+    {
       "code": "1413",
       "name": "宏洲",
       "market": "上市",
@@ -210,19 +223,6 @@
       "reg_vol_lots": 51.2,
       "odd_vol_lots": 0.44,
       "odd_trades": 6
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "market": "上市",
-      "close": 98.5,
-      "avg_value": 626450.4523073526,
-      "avg_lots_per_trade": 6.36,
-      "change_pct": -0.91,
-      "reg_trades": 4529,
-      "reg_vol_lots": 28804.0,
-      "odd_vol_lots": 41.99,
-      "odd_trades": 1681
     },
     {
       "code": "1445",
@@ -251,6 +251,19 @@
       "odd_trades": 37
     },
     {
+      "code": "1102",
+      "name": "亞泥",
+      "market": "上市",
+      "close": 32.3,
+      "avg_value": 177340.33486238532,
+      "avg_lots_per_trade": 5.49,
+      "change_pct": 1.73,
+      "reg_trades": 1962,
+      "reg_vol_lots": 10772.19,
+      "odd_vol_lots": 28.56,
+      "odd_trades": 350
+    },
+    {
       "code": "2371",
       "name": "大同",
       "market": "上市",
@@ -262,6 +275,32 @@
       "reg_vol_lots": 15191.79,
       "odd_vol_lots": 30.39,
       "odd_trades": 294
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "market": "上市",
+      "close": 17.5,
+      "avg_value": 95123.65942028986,
+      "avg_lots_per_trade": 5.44,
+      "change_pct": 2.34,
+      "reg_trades": 8487,
+      "reg_vol_lots": 46132.26,
+      "odd_vol_lots": 113.72,
+      "odd_trades": 1266
+    },
+    {
+      "code": "9945",
+      "name": "潤泰新",
+      "market": "上市",
+      "close": 25.0,
+      "avg_value": 135603.40801514674,
+      "avg_lots_per_trade": 5.42,
+      "change_pct": 1.63,
+      "reg_trades": 3169,
+      "reg_vol_lots": 17189.09,
+      "odd_vol_lots": 33.1,
+      "odd_trades": 440
     },
     {
       "code": "2801",
@@ -316,32 +355,6 @@
       "odd_trades": 1043
     },
     {
-      "code": "1102",
-      "name": "亞泥",
-      "market": "上市",
-      "close": 32.3,
-      "avg_value": 162721.99745028047,
-      "avg_lots_per_trade": 5.04,
-      "change_pct": 1.73,
-      "reg_trades": 1961,
-      "reg_vol_lots": 9879.19,
-      "odd_vol_lots": 28.56,
-      "odd_trades": 350
-    },
-    {
-      "code": "2002",
-      "name": "中鋼",
-      "market": "上市",
-      "close": 17.5,
-      "avg_value": 88150.12933066225,
-      "avg_lots_per_trade": 5.04,
-      "change_pct": 2.34,
-      "reg_trades": 8486,
-      "reg_vol_lots": 42745.26,
-      "odd_vol_lots": 113.72,
-      "odd_trades": 1266
-    },
-    {
       "code": "1312",
       "name": "國喬",
       "market": "上市",
@@ -368,6 +381,19 @@
       "odd_trades": 0
     },
     {
+      "code": "2845",
+      "name": "遠東銀",
+      "market": "上市",
+      "close": 11.45,
+      "avg_value": 56231.94064840362,
+      "avg_lots_per_trade": 4.91,
+      "change_pct": 0.44,
+      "reg_trades": 5074,
+      "reg_vol_lots": 24918.85,
+      "odd_vol_lots": 39.4,
+      "odd_trades": 329
+    },
+    {
       "code": "1101",
       "name": "台泥",
       "market": "上市",
@@ -379,6 +405,19 @@
       "reg_vol_lots": 31722.09,
       "odd_vol_lots": 72.9,
       "odd_trades": 957
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "market": "上市",
+      "close": 58.4,
+      "avg_value": 282862.2386339381,
+      "avg_lots_per_trade": 4.84,
+      "change_pct": 1.92,
+      "reg_trades": 7496,
+      "reg_vol_lots": 36307.11,
+      "odd_vol_lots": 99.17,
+      "odd_trades": 3705
     },
     {
       "code": "2834",
@@ -407,30 +446,17 @@
       "odd_trades": 154
     },
     {
-      "code": "2845",
-      "name": "遠東銀",
+      "code": "1402",
+      "name": "遠東新",
       "market": "上市",
-      "close": 11.45,
-      "avg_value": 53911.49553518627,
-      "avg_lots_per_trade": 4.71,
-      "change_pct": 0.44,
-      "reg_trades": 5073,
-      "reg_vol_lots": 23885.85,
-      "odd_vol_lots": 39.4,
-      "odd_trades": 329
-    },
-    {
-      "code": "2885",
-      "name": "元大金",
-      "market": "上市",
-      "close": 58.4,
-      "avg_value": 275347.4433947157,
-      "avg_lots_per_trade": 4.71,
-      "change_pct": 1.92,
-      "reg_trades": 7494,
-      "reg_vol_lots": 35333.11,
-      "odd_vol_lots": 99.17,
-      "odd_trades": 3705
+      "close": 26.05,
+      "avg_value": 121412.15478854193,
+      "avg_lots_per_trade": 4.66,
+      "change_pct": 3.37,
+      "reg_trades": 8134,
+      "reg_vol_lots": 37910.42,
+      "odd_vol_lots": 43.97,
+      "odd_trades": 542
     },
     {
       "code": "5880",
@@ -485,19 +511,6 @@
       "odd_trades": 16
     },
     {
-      "code": "1402",
-      "name": "遠東新",
-      "market": "上市",
-      "close": 26.05,
-      "avg_value": 117426.53597073651,
-      "avg_lots_per_trade": 4.51,
-      "change_pct": 3.37,
-      "reg_trades": 8133,
-      "reg_vol_lots": 36661.42,
-      "odd_vol_lots": 43.97,
-      "odd_trades": 542
-    },
-    {
       "code": "6186",
       "name": "新潤",
       "market": "櫃買",
@@ -550,6 +563,19 @@
       "odd_trades": 5
     },
     {
+      "code": "2409",
+      "name": "友達",
+      "market": "上市",
+      "close": 22.2,
+      "avg_value": 96704.93683013144,
+      "avg_lots_per_trade": 4.36,
+      "change_pct": -3.27,
+      "reg_trades": 31648,
+      "reg_vol_lots": 137861.16,
+      "odd_vol_lots": 272.9,
+      "odd_trades": 3125
+    },
+    {
       "code": "2897",
       "name": "王道銀行",
       "market": "上市",
@@ -563,6 +589,19 @@
       "odd_trades": 181
     },
     {
+      "code": "4904",
+      "name": "遠傳",
+      "market": "上市",
+      "close": 103.5,
+      "avg_value": 445778.14827586204,
+      "avg_lots_per_trade": 4.31,
+      "change_pct": 0.49,
+      "reg_trades": 2610,
+      "reg_vol_lots": 11241.36,
+      "odd_vol_lots": 15.57,
+      "odd_trades": 423
+    },
+    {
       "code": "0052",
       "name": "富邦科技",
       "market": "上市",
@@ -574,19 +613,6 @@
       "reg_vol_lots": 20713.88,
       "odd_vol_lots": 263.81,
       "odd_trades": 3388
-    },
-    {
-      "code": "4904",
-      "name": "遠傳",
-      "market": "上市",
-      "close": 103.5,
-      "avg_value": 435634.71330011496,
-      "avg_lots_per_trade": 4.21,
-      "change_pct": 0.49,
-      "reg_trades": 2609,
-      "reg_vol_lots": 10981.36,
-      "odd_vol_lots": 15.57,
-      "odd_trades": 423
     },
     {
       "code": "8444",
@@ -615,6 +641,19 @@
       "odd_trades": 254
     },
     {
+      "code": "3231",
+      "name": "緯創",
+      "market": "上市",
+      "close": 148.5,
+      "avg_value": 618393.8261682242,
+      "avg_lots_per_trade": 4.16,
+      "change_pct": 3.12,
+      "reg_trades": 14445,
+      "reg_vol_lots": 60152.85,
+      "odd_vol_lots": 277.75,
+      "odd_trades": 4753
+    },
+    {
       "code": "9905",
       "name": "大華",
       "market": "上市",
@@ -626,19 +665,6 @@
       "reg_vol_lots": 158.0,
       "odd_vol_lots": 1.05,
       "odd_trades": 17
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "market": "上市",
-      "close": 148.5,
-      "avg_value": 611199.9459253618,
-      "avg_lots_per_trade": 4.12,
-      "change_pct": 3.12,
-      "reg_trades": 14443,
-      "reg_vol_lots": 59444.85,
-      "odd_vol_lots": 277.75,
-      "odd_trades": 4753
     },
     {
       "code": "6505",
@@ -680,6 +706,32 @@
       "odd_trades": 376
     },
     {
+      "code": "9904",
+      "name": "寶成",
+      "market": "上市",
+      "close": 24.05,
+      "avg_value": 96958.56887565153,
+      "avg_lots_per_trade": 4.03,
+      "change_pct": 0.84,
+      "reg_trades": 2686,
+      "reg_vol_lots": 10828.72,
+      "odd_vol_lots": 20.75,
+      "odd_trades": 279
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "market": "上市",
+      "close": 45.05,
+      "avg_value": 180561.9879326241,
+      "avg_lots_per_trade": 4.01,
+      "change_pct": -1.21,
+      "reg_trades": 14100,
+      "reg_vol_lots": 56513.3,
+      "odd_vol_lots": 72.78,
+      "odd_trades": 1391
+    },
+    {
       "code": "2836",
       "name": "高雄銀",
       "market": "上市",
@@ -717,19 +769,6 @@
       "reg_vol_lots": 811.0,
       "odd_vol_lots": 0.67,
       "odd_trades": 15
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "market": "上市",
-      "close": 22.2,
-      "avg_value": 88031.25958414965,
-      "avg_lots_per_trade": 3.97,
-      "change_pct": -3.27,
-      "reg_trades": 31646,
-      "reg_vol_lots": 125488.16,
-      "odd_vol_lots": 272.9,
-      "odd_trades": 3125
     },
     {
       "code": "4148",
@@ -771,19 +810,6 @@
       "odd_trades": 5488
     },
     {
-      "code": "9904",
-      "name": "寶成",
-      "market": "上市",
-      "close": 24.05,
-      "avg_value": 94710.60186219739,
-      "avg_lots_per_trade": 3.94,
-      "change_pct": 0.84,
-      "reg_trades": 2685,
-      "reg_vol_lots": 10573.72,
-      "odd_vol_lots": 20.75,
-      "odd_trades": 279
-    },
-    {
       "code": "1457",
       "name": "宜進",
       "market": "上市",
@@ -795,19 +821,6 @@
       "reg_vol_lots": 192.0,
       "odd_vol_lots": 0.96,
       "odd_trades": 22
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "market": "上市",
-      "close": 45.05,
-      "avg_value": 176478.46867508334,
-      "avg_lots_per_trade": 3.92,
-      "change_pct": -1.21,
-      "reg_trades": 14099,
-      "reg_vol_lots": 55231.3,
-      "odd_vol_lots": 72.78,
-      "odd_trades": 1391
     },
     {
       "code": "2881",
@@ -862,6 +875,19 @@
       "odd_trades": 187
     },
     {
+      "code": "2892",
+      "name": "第一金",
+      "market": "上市",
+      "close": 34.3,
+      "avg_value": 131192.6070987058,
+      "avg_lots_per_trade": 3.82,
+      "change_pct": 0.15,
+      "reg_trades": 10354,
+      "reg_vol_lots": 39602.57,
+      "odd_vol_lots": 91.56,
+      "odd_trades": 1355
+    },
+    {
       "code": "2889",
       "name": "國票金",
       "market": "上市",
@@ -875,17 +901,17 @@
       "odd_trades": 303
     },
     {
-      "code": "2892",
-      "name": "第一金",
+      "code": "2838",
+      "name": "聯邦銀",
       "market": "上市",
-      "close": 34.3,
-      "avg_value": 127133.54137931034,
-      "avg_lots_per_trade": 3.71,
-      "change_pct": 0.15,
-      "reg_trades": 10353,
-      "reg_vol_lots": 38373.57,
-      "odd_vol_lots": 91.56,
-      "odd_trades": 1355
+      "close": 17.5,
+      "avg_value": 63915.810679611655,
+      "avg_lots_per_trade": 3.65,
+      "change_pct": 1.16,
+      "reg_trades": 515,
+      "reg_vol_lots": 1880.95,
+      "odd_vol_lots": 17.46,
+      "odd_trades": 155
     },
     {
       "code": "6244",
@@ -1070,6 +1096,19 @@
       "odd_trades": 5185
     },
     {
+      "code": "2330",
+      "name": "台積電",
+      "market": "上市",
+      "close": 2125.0,
+      "avg_value": 7044759.162754304,
+      "avg_lots_per_trade": 3.32,
+      "change_pct": 1.67,
+      "reg_trades": 15975,
+      "reg_vol_lots": 52960.01,
+      "odd_vol_lots": 1390.34,
+      "odd_trades": 63339
+    },
+    {
       "code": "2706",
       "name": "第一店",
       "market": "上市",
@@ -1161,6 +1200,19 @@
       "odd_trades": 3
     },
     {
+      "code": "2104",
+      "name": "國際中橡",
+      "market": "上市",
+      "close": 7.98,
+      "avg_value": 25757.592943820226,
+      "avg_lots_per_trade": 3.23,
+      "change_pct": -1.48,
+      "reg_trades": 890,
+      "reg_vol_lots": 2872.71,
+      "odd_vol_lots": 7.54,
+      "odd_trades": 101
+    },
+    {
       "code": "2323",
       "name": "中環",
       "market": "上市",
@@ -1213,19 +1265,6 @@
       "odd_trades": 69
     },
     {
-      "code": "2330",
-      "name": "台積電",
-      "market": "上市",
-      "close": 2125.0,
-      "avg_value": 6521585.591441639,
-      "avg_lots_per_trade": 3.07,
-      "change_pct": 1.67,
-      "reg_trades": 15961,
-      "reg_vol_lots": 48984.01,
-      "odd_vol_lots": 1390.34,
-      "odd_trades": 63339
-    },
-    {
       "code": "5907",
       "name": "大洋-KY",
       "market": "上市",
@@ -1252,17 +1291,17 @@
       "odd_trades": 66071
     },
     {
-      "code": "2104",
-      "name": "國際中橡",
+      "code": "1434",
+      "name": "福懋",
       "market": "上市",
-      "close": 7.98,
-      "avg_value": 24242.629606299215,
-      "avg_lots_per_trade": 3.04,
-      "change_pct": -1.48,
-      "reg_trades": 889,
-      "reg_vol_lots": 2700.71,
-      "odd_vol_lots": 7.54,
-      "odd_trades": 101
+      "close": 15.1,
+      "avg_value": 45794.02312138728,
+      "avg_lots_per_trade": 3.03,
+      "change_pct": -0.66,
+      "reg_trades": 346,
+      "reg_vol_lots": 1049.32,
+      "odd_vol_lots": 6.6,
+      "odd_trades": 167
     },
     {
       "code": "8076",
@@ -1276,6 +1315,19 @@
       "reg_vol_lots": 2705.0,
       "odd_vol_lots": 16.86,
       "odd_trades": 256
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "market": "上市",
+      "close": 222.5,
+      "avg_value": 671149.1892746293,
+      "avg_lots_per_trade": 3.02,
+      "change_pct": 3.01,
+      "reg_trades": 17398,
+      "reg_vol_lots": 52479.34,
+      "odd_vol_lots": 572.78,
+      "odd_trades": 8674
     },
     {
       "code": "2849",
@@ -1315,19 +1367,6 @@
       "reg_vol_lots": 1087.33,
       "odd_vol_lots": 48.7,
       "odd_trades": 831
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "market": "上市",
-      "close": 222.5,
-      "avg_value": 667261.3586456657,
-      "avg_lots_per_trade": 3.0,
-      "change_pct": 3.01,
-      "reg_trades": 17396,
-      "reg_vol_lots": 52169.34,
-      "odd_vol_lots": 572.78,
-      "odd_trades": 8674
     },
     {
       "code": "4558",
@@ -1393,19 +1432,6 @@
       "reg_vol_lots": 6.0,
       "odd_vol_lots": 0.05,
       "odd_trades": 1
-    },
-    {
-      "code": "2838",
-      "name": "聯邦銀",
-      "market": "上市",
-      "close": 17.5,
-      "avg_value": 52328.09824902724,
-      "avg_lots_per_trade": 2.99,
-      "change_pct": 1.16,
-      "reg_trades": 514,
-      "reg_vol_lots": 1536.95,
-      "odd_vol_lots": 17.46,
-      "odd_trades": 155
     },
     {
       "code": "5531",
@@ -1564,6 +1590,19 @@
       "odd_trades": 61
     },
     {
+      "code": "2382",
+      "name": "廣達",
+      "market": "上市",
+      "close": 281.0,
+      "avg_value": 809751.7622798887,
+      "avg_lots_per_trade": 2.88,
+      "change_pct": 3.88,
+      "reg_trades": 15106,
+      "reg_vol_lots": 43530.64,
+      "odd_vol_lots": 282.9,
+      "odd_trades": 4886
+    },
+    {
       "code": "3494",
       "name": "誠研",
       "market": "上市",
@@ -1603,19 +1642,6 @@
       "odd_trades": 38
     },
     {
-      "code": "2382",
-      "name": "廣達",
-      "market": "上市",
-      "close": 281.0,
-      "avg_value": 800485.2115855678,
-      "avg_lots_per_trade": 2.85,
-      "change_pct": 3.88,
-      "reg_trades": 15105,
-      "reg_vol_lots": 43029.64,
-      "odd_vol_lots": 282.9,
-      "odd_trades": 4886
-    },
-    {
       "code": "3045",
       "name": "台灣大",
       "market": "上市",
@@ -1629,17 +1655,17 @@
       "odd_trades": 1712
     },
     {
-      "code": "1434",
-      "name": "福懋",
+      "code": "5871",
+      "name": "中租-KY",
       "market": "上市",
-      "close": 15.1,
-      "avg_value": 42906.759420289854,
+      "close": 94.4,
+      "avg_value": 267682.3831818182,
       "avg_lots_per_trade": 2.84,
-      "change_pct": -0.66,
-      "reg_trades": 345,
-      "reg_vol_lots": 980.32,
-      "odd_vol_lots": 6.6,
-      "odd_trades": 167
+      "change_pct": 0.0,
+      "reg_trades": 3520,
+      "reg_vol_lots": 9981.38,
+      "odd_vol_lots": 64.86,
+      "odd_trades": 1535
     },
     {
       "code": "8422",
@@ -1653,6 +1679,19 @@
       "reg_vol_lots": 4276.18,
       "odd_vol_lots": 27.05,
       "odd_trades": 545
+    },
+    {
+      "code": "1310",
+      "name": "台苯",
+      "market": "上市",
+      "close": 6.74,
+      "avg_value": 19001.888169934642,
+      "avg_lots_per_trade": 2.82,
+      "change_pct": 0.0,
+      "reg_trades": 306,
+      "reg_vol_lots": 862.7,
+      "odd_vol_lots": 6.39,
+      "odd_trades": 62
     },
     {
       "code": "2908",
@@ -1679,19 +1718,6 @@
       "reg_vol_lots": 31.0,
       "odd_vol_lots": 0.31,
       "odd_trades": 7
-    },
-    {
-      "code": "5871",
-      "name": "中租-KY",
-      "market": "上市",
-      "close": 94.4,
-      "avg_value": 265692.86410912196,
-      "avg_lots_per_trade": 2.81,
-      "change_pct": 0.0,
-      "reg_trades": 3519,
-      "reg_vol_lots": 9904.38,
-      "odd_vol_lots": 64.86,
-      "odd_trades": 1535
     },
     {
       "code": "2719",
@@ -1744,6 +1770,19 @@
       "reg_vol_lots": 288.1,
       "odd_vol_lots": 7.0,
       "odd_trades": 63
+    },
+    {
+      "code": "2349",
+      "name": "錸德",
+      "market": "上市",
+      "close": 8.35,
+      "avg_value": 23146.28300198807,
+      "avg_lots_per_trade": 2.77,
+      "change_pct": 0.6,
+      "reg_trades": 503,
+      "reg_vol_lots": 1394.32,
+      "odd_vol_lots": 5.2,
+      "odd_trades": 101
     },
     {
       "code": "1718",
@@ -1835,6 +1874,32 @@
       "reg_vol_lots": 6863.49,
       "odd_vol_lots": 210.54,
       "odd_trades": 5822
+    },
+    {
+      "code": "1304",
+      "name": "台聚",
+      "market": "上市",
+      "close": 9.8,
+      "avg_value": 26785.82102496715,
+      "avg_lots_per_trade": 2.73,
+      "change_pct": 1.98,
+      "reg_trades": 761,
+      "reg_vol_lots": 2080.0,
+      "odd_vol_lots": 7.69,
+      "odd_trades": 99
+    },
+    {
+      "code": "2107",
+      "name": "厚生",
+      "market": "上市",
+      "close": 27.25,
+      "avg_value": 74438.85823170732,
+      "avg_lots_per_trade": 2.73,
+      "change_pct": 1.49,
+      "reg_trades": 164,
+      "reg_vol_lots": 448.0,
+      "odd_vol_lots": 4.74,
+      "odd_trades": 57
     },
     {
       "code": "9103",
@@ -1954,6 +2019,19 @@
       "odd_trades": 103
     },
     {
+      "code": "6005",
+      "name": "群益證",
+      "market": "上市",
+      "close": 23.65,
+      "avg_value": 63474.01587859424,
+      "avg_lots_per_trade": 2.68,
+      "change_pct": 0.0,
+      "reg_trades": 1565,
+      "reg_vol_lots": 4200.29,
+      "odd_vol_lots": 33.63,
+      "odd_trades": 518
+    },
+    {
       "code": "8049",
       "name": "晶采",
       "market": "櫃買",
@@ -2006,19 +2084,6 @@
       "odd_trades": 0
     },
     {
-      "code": "9945",
-      "name": "潤泰新",
-      "market": "上市",
-      "close": 25.0,
-      "avg_value": 65959.3177511055,
-      "avg_lots_per_trade": 2.64,
-      "change_pct": 1.63,
-      "reg_trades": 3166,
-      "reg_vol_lots": 8353.09,
-      "odd_vol_lots": 33.1,
-      "odd_trades": 440
-    },
-    {
       "code": "9931",
       "name": "欣高",
       "market": "上市",
@@ -2030,6 +2095,19 @@
       "reg_vol_lots": 34.0,
       "odd_vol_lots": 0.09,
       "odd_trades": 3
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "market": "上市",
+      "close": 172.5,
+      "avg_value": 450744.4618196588,
+      "avg_lots_per_trade": 2.61,
+      "change_pct": 0.88,
+      "reg_trades": 6155,
+      "reg_vol_lots": 16083.08,
+      "odd_vol_lots": 93.35,
+      "odd_trades": 6702
     },
     {
       "code": "1463",
@@ -2071,19 +2149,6 @@
       "odd_trades": 2566
     },
     {
-      "code": "2349",
-      "name": "錸德",
-      "market": "上市",
-      "close": 8.35,
-      "avg_value": 21662.112250996015,
-      "avg_lots_per_trade": 2.59,
-      "change_pct": 0.6,
-      "reg_trades": 502,
-      "reg_vol_lots": 1302.32,
-      "odd_vol_lots": 5.2,
-      "odd_trades": 101
-    },
-    {
       "code": "5324",
       "name": "士開",
       "market": "櫃買",
@@ -2108,19 +2173,6 @@
       "reg_vol_lots": 1101.2,
       "odd_vol_lots": 4.09,
       "odd_trades": 70
-    },
-    {
-      "code": "1304",
-      "name": "台聚",
-      "market": "上市",
-      "close": 9.8,
-      "avg_value": 25041.591842105263,
-      "avg_lots_per_trade": 2.56,
-      "change_pct": 1.98,
-      "reg_trades": 760,
-      "reg_vol_lots": 1942.0,
-      "odd_vol_lots": 7.69,
-      "odd_trades": 99
     },
     {
       "code": "1780",
@@ -2214,6 +2266,19 @@
       "odd_trades": 163
     },
     {
+      "code": "3703",
+      "name": "欣陸",
+      "market": "上市",
+      "close": 21.75,
+      "avg_value": 54880.052250803856,
+      "avg_lots_per_trade": 2.52,
+      "change_pct": -0.23,
+      "reg_trades": 933,
+      "reg_vol_lots": 2354.16,
+      "odd_vol_lots": 5.1,
+      "odd_trades": 90
+    },
+    {
       "code": "2201",
       "name": "裕隆",
       "market": "上市",
@@ -2251,6 +2316,19 @@
       "reg_vol_lots": 969.0,
       "odd_vol_lots": 8.83,
       "odd_trades": 201
+    },
+    {
+      "code": "1313",
+      "name": "聯成",
+      "market": "上市",
+      "close": 10.0,
+      "avg_value": 24672.889200561007,
+      "avg_lots_per_trade": 2.47,
+      "change_pct": -0.5,
+      "reg_trades": 713,
+      "reg_vol_lots": 1759.18,
+      "odd_vol_lots": 4.96,
+      "odd_trades": 63
     },
     {
       "code": "2614",
@@ -2344,19 +2422,6 @@
       "odd_trades": 580
     },
     {
-      "code": "3703",
-      "name": "欣陸",
-      "market": "上市",
-      "close": 21.75,
-      "avg_value": 53001.97290772532,
-      "avg_lots_per_trade": 2.44,
-      "change_pct": -0.23,
-      "reg_trades": 932,
-      "reg_vol_lots": 2271.16,
-      "odd_vol_lots": 5.1,
-      "odd_trades": 90
-    },
-    {
       "code": "8429",
       "name": "金麗-KY",
       "market": "上市",
@@ -2381,6 +2446,19 @@
       "reg_vol_lots": 56.0,
       "odd_vol_lots": 2.75,
       "odd_trades": 32
+    },
+    {
+      "code": "2208",
+      "name": "台船",
+      "market": "上市",
+      "close": 16.75,
+      "avg_value": 40456.49651972158,
+      "avg_lots_per_trade": 2.42,
+      "change_pct": 6.01,
+      "reg_trades": 2586,
+      "reg_vol_lots": 6246.0,
+      "odd_vol_lots": 23.9,
+      "odd_trades": 365
     },
     {
       "code": "3711",
@@ -2461,19 +2539,6 @@
       "odd_trades": 62
     },
     {
-      "code": "6005",
-      "name": "群益證",
-      "market": "上市",
-      "close": 23.65,
-      "avg_value": 56649.44683503836,
-      "avg_lots_per_trade": 2.4,
-      "change_pct": 0.0,
-      "reg_trades": 1564,
-      "reg_vol_lots": 3746.29,
-      "odd_vol_lots": 33.63,
-      "odd_trades": 518
-    },
-    {
       "code": "6229",
       "name": "研通",
       "market": "櫃買",
@@ -2485,19 +2550,6 @@
       "reg_vol_lots": 36.0,
       "odd_vol_lots": 0.59,
       "odd_trades": 16
-    },
-    {
-      "code": "2208",
-      "name": "台船",
-      "market": "上市",
-      "close": 16.75,
-      "avg_value": 40031.52804642166,
-      "avg_lots_per_trade": 2.39,
-      "change_pct": 6.01,
-      "reg_trades": 2585,
-      "reg_vol_lots": 6178.0,
-      "odd_vol_lots": 23.9,
-      "odd_trades": 365
     },
     {
       "code": "2945",
@@ -2513,6 +2565,19 @@
       "odd_trades": 6
     },
     {
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "close": 194.0,
+      "avg_value": 463097.40670584165,
+      "avg_lots_per_trade": 2.39,
+      "change_pct": 4.3,
+      "reg_trades": 14465,
+      "reg_vol_lots": 34529.4,
+      "odd_vol_lots": 220.89,
+      "odd_trades": 3378
+    },
+    {
       "code": "2258",
       "name": "鴻華先進-創",
       "market": "上市",
@@ -2524,6 +2589,19 @@
       "reg_vol_lots": 534.0,
       "odd_vol_lots": 0.09,
       "odd_trades": 5
+    },
+    {
+      "code": "4763",
+      "name": "材料*-KY",
+      "market": "上市",
+      "close": 30.95,
+      "avg_value": 73577.15229971928,
+      "avg_lots_per_trade": 2.38,
+      "change_pct": 1.14,
+      "reg_trades": 4631,
+      "reg_vol_lots": 11009.23,
+      "odd_vol_lots": 21.66,
+      "odd_trades": 369
     },
     {
       "code": "4167",
@@ -2578,19 +2656,6 @@
       "odd_trades": 13331
     },
     {
-      "code": "3036",
-      "name": "文曄",
-      "market": "上市",
-      "close": 194.0,
-      "avg_value": 459038.577710177,
-      "avg_lots_per_trade": 2.37,
-      "change_pct": 4.3,
-      "reg_trades": 14464,
-      "reg_vol_lots": 34224.4,
-      "odd_vol_lots": 220.89,
-      "odd_trades": 3378
-    },
-    {
       "code": "2038",
       "name": "海光",
       "market": "上市",
@@ -2602,19 +2667,6 @@
       "reg_vol_lots": 250.41,
       "odd_vol_lots": 2.18,
       "odd_trades": 55
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "market": "上市",
-      "close": 172.5,
-      "avg_value": 407734.75178745535,
-      "avg_lots_per_trade": 2.36,
-      "change_pct": 0.88,
-      "reg_trades": 6154,
-      "reg_vol_lots": 14546.08,
-      "odd_vol_lots": 93.35,
-      "odd_trades": 6702
     },
     {
       "code": "2538",
@@ -2630,6 +2682,19 @@
       "odd_trades": 99
     },
     {
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "close": 85.2,
+      "avg_value": 201081.2132600603,
+      "avg_lots_per_trade": 2.36,
+      "change_pct": 0.59,
+      "reg_trades": 16923,
+      "reg_vol_lots": 39940.11,
+      "odd_vol_lots": 107.59,
+      "odd_trades": 5700
+    },
+    {
       "code": "1437",
       "name": "勤益控",
       "market": "上市",
@@ -2641,19 +2706,6 @@
       "reg_vol_lots": 73.0,
       "odd_vol_lots": 0.02,
       "odd_trades": 2
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "market": "上市",
-      "close": 85.2,
-      "avg_value": 200504.01678288617,
-      "avg_lots_per_trade": 2.35,
-      "change_pct": 0.59,
-      "reg_trades": 16922,
-      "reg_vol_lots": 39823.11,
-      "odd_vol_lots": 107.59,
-      "odd_trades": 5700
     },
     {
       "code": "1326",
@@ -2797,19 +2849,6 @@
       "reg_vol_lots": 21277.06,
       "odd_vol_lots": 149.05,
       "odd_trades": 3947
-    },
-    {
-      "code": "1313",
-      "name": "聯成",
-      "market": "上市",
-      "close": 10.0,
-      "avg_value": 22923.83426966292,
-      "avg_lots_per_trade": 2.29,
-      "change_pct": -0.5,
-      "reg_trades": 712,
-      "reg_vol_lots": 1632.18,
-      "odd_vol_lots": 4.96,
-      "odd_trades": 63
     },
     {
       "code": "6770",
@@ -3007,6 +3046,19 @@
       "odd_trades": 65
     },
     {
+      "code": "6120",
+      "name": "達運",
+      "market": "上市",
+      "close": 9.38,
+      "avg_value": 20927.721553030307,
+      "avg_lots_per_trade": 2.23,
+      "change_pct": 0.0,
+      "reg_trades": 528,
+      "reg_vol_lots": 1178.02,
+      "odd_vol_lots": 5.4,
+      "odd_trades": 63
+    },
+    {
       "code": "8105",
       "name": "凌巨",
       "market": "上市",
@@ -3046,6 +3098,19 @@
       "odd_trades": 4
     },
     {
+      "code": "1527",
+      "name": "鑽全",
+      "market": "上市",
+      "close": 25.85,
+      "avg_value": 57161.63169014085,
+      "avg_lots_per_trade": 2.21,
+      "change_pct": 1.17,
+      "reg_trades": 71,
+      "reg_vol_lots": 157.0,
+      "odd_vol_lots": 0.99,
+      "odd_trades": 63
+    },
+    {
       "code": "2912",
       "name": "統一超",
       "market": "上市",
@@ -3070,6 +3135,19 @@
       "reg_vol_lots": 33.0,
       "odd_vol_lots": 0.39,
       "odd_trades": 8
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "close": 101.5,
+      "avg_value": 223758.37923407482,
+      "avg_lots_per_trade": 2.2,
+      "change_pct": -9.78,
+      "reg_trades": 55384,
+      "reg_vol_lots": 122094.92,
+      "odd_vol_lots": 982.24,
+      "odd_trades": 14361
     },
     {
       "code": "2442",
@@ -3371,6 +3449,19 @@
       "odd_trades": 21
     },
     {
+      "code": "1303",
+      "name": "南亞",
+      "market": "上市",
+      "close": 197.0,
+      "avg_value": 420477.0039166317,
+      "avg_lots_per_trade": 2.13,
+      "change_pct": -8.58,
+      "reg_trades": 57192,
+      "reg_vol_lots": 122070.66,
+      "odd_vol_lots": 1196.12,
+      "odd_trades": 28178
+    },
+    {
       "code": "1321",
       "name": "大洋",
       "market": "上市",
@@ -3382,19 +3473,6 @@
       "reg_vol_lots": 438.0,
       "odd_vol_lots": 0.71,
       "odd_trades": 11
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "market": "上市",
-      "close": 101.5,
-      "avg_value": 215724.92010653668,
-      "avg_lots_per_trade": 2.13,
-      "change_pct": -9.78,
-      "reg_trades": 55380,
-      "reg_vol_lots": 117702.92,
-      "odd_vol_lots": 982.24,
-      "odd_trades": 14361
     },
     {
       "code": "2646",
@@ -3514,19 +3592,6 @@
       "odd_trades": 33
     },
     {
-      "code": "1303",
-      "name": "南亞",
-      "market": "上市",
-      "close": 197.0,
-      "avg_value": 413478.04388802435,
-      "avg_lots_per_trade": 2.1,
-      "change_pct": -8.58,
-      "reg_trades": 57191,
-      "reg_vol_lots": 120036.66,
-      "odd_vol_lots": 1196.12,
-      "odd_trades": 28178
-    },
-    {
       "code": "4161",
       "name": "聿新科",
       "market": "櫃買",
@@ -3553,6 +3618,19 @@
       "odd_trades": 3
     },
     {
+      "code": "8213",
+      "name": "志超",
+      "market": "上市",
+      "close": 33.0,
+      "avg_value": 69027.94327990134,
+      "avg_lots_per_trade": 2.09,
+      "change_pct": -1.79,
+      "reg_trades": 811,
+      "reg_vol_lots": 1696.41,
+      "odd_vol_lots": 9.25,
+      "odd_trades": 431
+    },
+    {
       "code": "4561",
       "name": "健椿",
       "market": "櫃買",
@@ -3564,6 +3642,19 @@
       "reg_vol_lots": 4022.0,
       "odd_vol_lots": 29.22,
       "odd_trades": 499
+    },
+    {
+      "code": "8163",
+      "name": "達方",
+      "market": "上市",
+      "close": 22.75,
+      "avg_value": 47409.940217391304,
+      "avg_lots_per_trade": 2.08,
+      "change_pct": 1.34,
+      "reg_trades": 322,
+      "reg_vol_lots": 671.03,
+      "odd_vol_lots": 4.14,
+      "odd_trades": 68
     },
     {
       "code": "3313",
@@ -3683,6 +3774,19 @@
       "odd_trades": 260
     },
     {
+      "code": "2377",
+      "name": "微星",
+      "market": "上市",
+      "close": 128.0,
+      "avg_value": 261277.07223113964,
+      "avg_lots_per_trade": 2.04,
+      "change_pct": 2.4,
+      "reg_trades": 2492,
+      "reg_vol_lots": 5086.74,
+      "odd_vol_lots": 52.9,
+      "odd_trades": 1021
+    },
+    {
       "code": "6166",
       "name": "凌華",
       "market": "上市",
@@ -3787,6 +3891,19 @@
       "odd_trades": 5426
     },
     {
+      "code": "2408",
+      "name": "南亞科",
+      "market": "上市",
+      "close": 289.0,
+      "avg_value": 586896.3314746768,
+      "avg_lots_per_trade": 2.03,
+      "change_pct": -8.98,
+      "reg_trades": 38917,
+      "reg_vol_lots": 79031.99,
+      "odd_vol_lots": 953.06,
+      "odd_trades": 29915
+    },
+    {
       "code": "4935",
       "name": "茂林-KY",
       "market": "上市",
@@ -3811,19 +3928,6 @@
       "reg_vol_lots": 5367.99,
       "odd_vol_lots": 15.18,
       "odd_trades": 213
-    },
-    {
-      "code": "6120",
-      "name": "達運",
-      "market": "上市",
-      "close": 9.38,
-      "avg_value": 19009.557836812146,
-      "avg_lots_per_trade": 2.03,
-      "change_pct": 0.0,
-      "reg_trades": 527,
-      "reg_vol_lots": 1068.02,
-      "odd_vol_lots": 5.4,
-      "odd_trades": 63
     },
     {
       "code": "6592",
@@ -3917,6 +4021,19 @@
       "odd_trades": 464
     },
     {
+      "code": "2331",
+      "name": "精英",
+      "market": "上市",
+      "close": 14.1,
+      "avg_value": 28347.80773195876,
+      "avg_lots_per_trade": 2.01,
+      "change_pct": 0.36,
+      "reg_trades": 582,
+      "reg_vol_lots": 1170.1,
+      "odd_vol_lots": 2.45,
+      "odd_trades": 45
+    },
+    {
       "code": "2354",
       "name": "鴻準",
       "market": "上市",
@@ -3928,6 +4045,19 @@
       "reg_vol_lots": 4421.9,
       "odd_vol_lots": 28.51,
       "odd_trades": 536
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "close": 776.0,
+      "avg_value": 1562612.7978013349,
+      "avg_lots_per_trade": 2.01,
+      "change_pct": 9.92,
+      "reg_trades": 5094,
+      "reg_vol_lots": 10257.67,
+      "odd_vol_lots": 338.23,
+      "odd_trades": 11882
     },
     {
       "code": "2547",
@@ -4112,19 +4242,6 @@
       "odd_trades": 6658
     },
     {
-      "code": "4763",
-      "name": "材料*-KY",
-      "market": "上市",
-      "close": 30.95,
-      "avg_value": 61226.4130237581,
-      "avg_lots_per_trade": 1.98,
-      "change_pct": 1.14,
-      "reg_trades": 4630,
-      "reg_vol_lots": 9159.23,
-      "odd_vol_lots": 21.66,
-      "odd_trades": 369
-    },
-    {
       "code": "3325",
       "name": "旭品",
       "market": "櫃買",
@@ -4164,19 +4281,6 @@
       "odd_trades": 42
     },
     {
-      "code": "2377",
-      "name": "微星",
-      "market": "上市",
-      "close": 128.0,
-      "avg_value": 251772.96828582897,
-      "avg_lots_per_trade": 1.97,
-      "change_pct": 2.4,
-      "reg_trades": 2491,
-      "reg_vol_lots": 4899.74,
-      "odd_vol_lots": 52.9,
-      "odd_trades": 1021
-    },
-    {
       "code": "8069",
       "name": "元太",
       "market": "櫃買",
@@ -4201,32 +4305,6 @@
       "reg_vol_lots": 45.0,
       "odd_vol_lots": 0.23,
       "odd_trades": 7
-    },
-    {
-      "code": "2395",
-      "name": "研華",
-      "market": "上市",
-      "close": 776.0,
-      "avg_value": 1520994.614266064,
-      "avg_lots_per_trade": 1.96,
-      "change_pct": 9.92,
-      "reg_trades": 5089,
-      "reg_vol_lots": 9974.67,
-      "odd_vol_lots": 338.23,
-      "odd_trades": 11882
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "market": "上市",
-      "close": 289.0,
-      "avg_value": 567313.2604908133,
-      "avg_lots_per_trade": 1.96,
-      "change_pct": -8.98,
-      "reg_trades": 38915,
-      "reg_vol_lots": 76390.99,
-      "odd_vol_lots": 953.06,
-      "odd_trades": 29915
     },
     {
       "code": "2415",
@@ -4294,6 +4372,32 @@
       "odd_trades": 4
     },
     {
+      "code": "1702",
+      "name": "南僑",
+      "market": "上市",
+      "close": 25.3,
+      "avg_value": 49009.895000000004,
+      "avg_lots_per_trade": 1.94,
+      "change_pct": -0.39,
+      "reg_trades": 140,
+      "reg_vol_lots": 271.2,
+      "odd_vol_lots": 3.91,
+      "odd_trades": 71
+    },
+    {
+      "code": "1907",
+      "name": "永豐餘",
+      "market": "上市",
+      "close": 24.15,
+      "avg_value": 46854.818,
+      "avg_lots_per_trade": 1.94,
+      "change_pct": 1.05,
+      "reg_trades": 525,
+      "reg_vol_lots": 1018.58,
+      "odd_vol_lots": 4.97,
+      "odd_trades": 71
+    },
+    {
       "code": "5388",
       "name": "中磊",
       "market": "上市",
@@ -4318,32 +4422,6 @@
       "reg_vol_lots": 3370.17,
       "odd_vol_lots": 38.82,
       "odd_trades": 621
-    },
-    {
-      "code": "8163",
-      "name": "達方",
-      "market": "上市",
-      "close": 22.75,
-      "avg_value": 44226.63785046729,
-      "avg_lots_per_trade": 1.94,
-      "change_pct": 1.34,
-      "reg_trades": 321,
-      "reg_vol_lots": 624.03,
-      "odd_vol_lots": 4.14,
-      "odd_trades": 68
-    },
-    {
-      "code": "8213",
-      "name": "志超",
-      "market": "上市",
-      "close": 33.0,
-      "avg_value": 63939.08888888889,
-      "avg_lots_per_trade": 1.94,
-      "change_pct": -1.79,
-      "reg_trades": 810,
-      "reg_vol_lots": 1569.41,
-      "odd_vol_lots": 9.25,
-      "odd_trades": 431
     },
     {
       "code": "4157",
@@ -4617,19 +4695,6 @@
       "reg_vol_lots": 19.0,
       "odd_vol_lots": 2.87,
       "odd_trades": 48
-    },
-    {
-      "code": "2331",
-      "name": "精英",
-      "market": "上市",
-      "close": 14.1,
-      "avg_value": 26624.99845094664,
-      "avg_lots_per_trade": 1.89,
-      "change_pct": 0.36,
-      "reg_trades": 581,
-      "reg_vol_lots": 1097.1,
-      "odd_vol_lots": 2.45,
-      "odd_trades": 45
     },
     {
       "code": "2498",
@@ -5217,19 +5282,6 @@
       "odd_trades": 74
     },
     {
-      "code": "1310",
-      "name": "台苯",
-      "market": "上市",
-      "close": 6.74,
-      "avg_value": 12279.992721311477,
-      "avg_lots_per_trade": 1.82,
-      "change_pct": 0.0,
-      "reg_trades": 305,
-      "reg_vol_lots": 555.7,
-      "odd_vol_lots": 6.39,
-      "odd_trades": 62
-    },
-    {
       "code": "3047",
       "name": "訊舟",
       "market": "上市",
@@ -5345,19 +5397,6 @@
       "reg_vol_lots": 79.5,
       "odd_vol_lots": 0.95,
       "odd_trades": 51
-    },
-    {
-      "code": "1907",
-      "name": "永豐餘",
-      "market": "上市",
-      "close": 24.15,
-      "avg_value": 43718.09055343511,
-      "avg_lots_per_trade": 1.81,
-      "change_pct": 1.05,
-      "reg_trades": 524,
-      "reg_vol_lots": 948.58,
-      "odd_vol_lots": 4.97,
-      "odd_trades": 71
     },
     {
       "code": "3054",
@@ -5529,6 +5568,19 @@
       "odd_trades": 0
     },
     {
+      "code": "2108",
+      "name": "南帝",
+      "market": "上市",
+      "close": 24.6,
+      "avg_value": 43961.91343283582,
+      "avg_lots_per_trade": 1.79,
+      "change_pct": 1.44,
+      "reg_trades": 201,
+      "reg_vol_lots": 359.2,
+      "odd_vol_lots": 2.02,
+      "odd_trades": 30
+    },
+    {
       "code": "2634",
       "name": "漢翔",
       "market": "上市",
@@ -5670,6 +5722,19 @@
       "reg_vol_lots": 68.0,
       "odd_vol_lots": 3.08,
       "odd_trades": 56
+    },
+    {
+      "code": "1227",
+      "name": "佳格",
+      "market": "上市",
+      "close": 23.6,
+      "avg_value": 42113.565591397855,
+      "avg_lots_per_trade": 1.78,
+      "change_pct": 4.42,
+      "reg_trades": 465,
+      "reg_vol_lots": 829.78,
+      "odd_vol_lots": 6.4,
+      "odd_trades": 78
     },
     {
       "code": "1475",
@@ -6543,19 +6608,6 @@
       "odd_trades": 4
     },
     {
-      "code": "1227",
-      "name": "佳格",
-      "market": "上市",
-      "close": 23.6,
-      "avg_value": 39915.53448275862,
-      "avg_lots_per_trade": 1.69,
-      "change_pct": 4.42,
-      "reg_trades": 464,
-      "reg_vol_lots": 784.78,
-      "odd_vol_lots": 6.4,
-      "odd_trades": 78
-    },
-    {
       "code": "1503",
       "name": "士電",
       "market": "上市",
@@ -7050,6 +7102,19 @@
       "odd_trades": 11
     },
     {
+      "code": "1515",
+      "name": "力山",
+      "market": "上市",
+      "close": 23.3,
+      "avg_value": 38437.23333333334,
+      "avg_lots_per_trade": 1.65,
+      "change_pct": 0.87,
+      "reg_trades": 228,
+      "reg_vol_lots": 376.12,
+      "odd_vol_lots": 3.35,
+      "odd_trades": 37
+    },
+    {
       "code": "1587",
       "name": "吉茂",
       "market": "上市",
@@ -7061,6 +7126,32 @@
       "reg_vol_lots": 142.2,
       "odd_vol_lots": 1.62,
       "odd_trades": 21
+    },
+    {
+      "code": "2362",
+      "name": "藍天",
+      "market": "上市",
+      "close": 37.3,
+      "avg_value": 61679.44395604396,
+      "avg_lots_per_trade": 1.65,
+      "change_pct": 2.19,
+      "reg_trades": 364,
+      "reg_vol_lots": 601.91,
+      "odd_vol_lots": 3.68,
+      "odd_trades": 91
+    },
+    {
+      "code": "2363",
+      "name": "矽統",
+      "market": "上市",
+      "close": 40.35,
+      "avg_value": 66674.4820404172,
+      "avg_lots_per_trade": 1.65,
+      "change_pct": -1.1,
+      "reg_trades": 1534,
+      "reg_vol_lots": 2534.79,
+      "odd_vol_lots": 21.63,
+      "odd_trades": 1022
     },
     {
       "code": "2516",
@@ -7139,6 +7230,19 @@
       "reg_vol_lots": 17983.0,
       "odd_vol_lots": 108.63,
       "odd_trades": 2591
+    },
+    {
+      "code": "1442",
+      "name": "名軒",
+      "market": "上市",
+      "close": 25.45,
+      "avg_value": 41699.765258215964,
+      "avg_lots_per_trade": 1.64,
+      "change_pct": 4.52,
+      "reg_trades": 213,
+      "reg_vol_lots": 349.0,
+      "odd_vol_lots": 3.8,
+      "odd_trades": 61
     },
     {
       "code": "1471",
@@ -7557,19 +7661,6 @@
       "odd_trades": 67
     },
     {
-      "code": "1702",
-      "name": "南僑",
-      "market": "上市",
-      "close": 25.3,
-      "avg_value": 40625.79352517986,
-      "avg_lots_per_trade": 1.61,
-      "change_pct": -0.39,
-      "reg_trades": 139,
-      "reg_vol_lots": 223.2,
-      "odd_vol_lots": 3.91,
-      "odd_trades": 71
-    },
-    {
       "code": "2385",
       "name": "群光",
       "market": "上市",
@@ -7947,19 +8038,6 @@
       "odd_trades": 120
     },
     {
-      "code": "2363",
-      "name": "矽統",
-      "market": "上市",
-      "close": 40.35,
-      "avg_value": 64217.48561643836,
-      "avg_lots_per_trade": 1.59,
-      "change_pct": -1.1,
-      "reg_trades": 1533,
-      "reg_vol_lots": 2439.79,
-      "odd_vol_lots": 21.63,
-      "odd_trades": 1022
-    },
-    {
       "code": "2637",
       "name": "慧洋-KY",
       "market": "上市",
@@ -8116,17 +8194,17 @@
       "odd_trades": 2
     },
     {
-      "code": "2108",
-      "name": "南帝",
+      "code": "2207",
+      "name": "和泰車",
       "market": "上市",
-      "close": 24.6,
-      "avg_value": 38892.723000000005,
+      "close": 557.0,
+      "avg_value": 877585.7725321889,
       "avg_lots_per_trade": 1.58,
-      "change_pct": 1.44,
-      "reg_trades": 200,
-      "reg_vol_lots": 316.2,
-      "odd_vol_lots": 2.02,
-      "odd_trades": 30
+      "change_pct": 0.36,
+      "reg_trades": 466,
+      "reg_vol_lots": 734.21,
+      "odd_vol_lots": 16.21,
+      "odd_trades": 548
     },
     {
       "code": "2237",
@@ -8211,11 +8289,11 @@
       "name": "緯穎",
       "market": "上市",
       "close": 1600.0,
-      "avg_value": 2523156.3025210085,
+      "avg_value": 2533651.078129376,
       "avg_lots_per_trade": 1.58,
       "change_pct": 2.24,
-      "reg_trades": 7140,
-      "reg_vol_lots": 11259.58,
+      "reg_trades": 7142,
+      "reg_vol_lots": 11309.58,
       "odd_vol_lots": 247.07,
       "odd_trades": 12019
     },
@@ -8322,6 +8400,32 @@
       "reg_vol_lots": 3666.2,
       "odd_vol_lots": 22.27,
       "odd_trades": 470
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "market": "上市",
+      "close": 768.0,
+      "avg_value": 1203875.4087530966,
+      "avg_lots_per_trade": 1.57,
+      "change_pct": 1.19,
+      "reg_trades": 3633,
+      "reg_vol_lots": 5694.9,
+      "odd_vol_lots": 80.0,
+      "odd_trades": 3109
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "market": "上市",
+      "close": 3630.0,
+      "avg_value": 5700103.196090047,
+      "avg_lots_per_trade": 1.57,
+      "change_pct": 0.55,
+      "reg_trades": 6752,
+      "reg_vol_lots": 10602.51,
+      "odd_vol_lots": 509.11,
+      "odd_trades": 33985
     },
     {
       "code": "2611",
@@ -8519,32 +8623,6 @@
       "odd_trades": 11571
     },
     {
-      "code": "2357",
-      "name": "華碩",
-      "market": "上市",
-      "close": 768.0,
-      "avg_value": 1198497.6211453746,
-      "avg_lots_per_trade": 1.56,
-      "change_pct": 1.19,
-      "reg_trades": 3632,
-      "reg_vol_lots": 5667.9,
-      "odd_vol_lots": 80.0,
-      "odd_trades": 3109
-    },
-    {
-      "code": "2362",
-      "name": "藍天",
-      "market": "上市",
-      "close": 37.3,
-      "avg_value": 58150.18622589531,
-      "avg_lots_per_trade": 1.56,
-      "change_pct": 2.19,
-      "reg_trades": 363,
-      "reg_vol_lots": 565.91,
-      "odd_vol_lots": 3.68,
-      "odd_trades": 91
-    },
-    {
       "code": "2401",
       "name": "凌陽",
       "market": "上市",
@@ -8727,6 +8805,19 @@
       "odd_trades": 13
     },
     {
+      "code": "3037",
+      "name": "欣興",
+      "market": "上市",
+      "close": 633.0,
+      "avg_value": 979279.9004307812,
+      "avg_lots_per_trade": 1.55,
+      "change_pct": -3.51,
+      "reg_trades": 30642,
+      "reg_vol_lots": 47404.57,
+      "odd_vol_lots": 747.12,
+      "odd_trades": 21985
+    },
+    {
       "code": "3048",
       "name": "益登",
       "market": "上市",
@@ -8738,6 +8829,19 @@
       "reg_vol_lots": 4771.0,
       "odd_vol_lots": 17.93,
       "odd_trades": 700
+    },
+    {
+      "code": "3059",
+      "name": "華晶科",
+      "market": "上市",
+      "close": 38.05,
+      "avg_value": 59149.24342522179,
+      "avg_lots_per_trade": 1.55,
+      "change_pct": 1.87,
+      "reg_trades": 3156,
+      "reg_vol_lots": 4906.05,
+      "odd_vol_lots": 51.33,
+      "odd_trades": 1559
     },
     {
       "code": "6239",
@@ -8933,32 +9037,6 @@
       "reg_vol_lots": 140.0,
       "odd_vol_lots": 3.04,
       "odd_trades": 46
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "market": "上市",
-      "close": 633.0,
-      "avg_value": 977948.3929702033,
-      "avg_lots_per_trade": 1.54,
-      "change_pct": -3.51,
-      "reg_trades": 30641,
-      "reg_vol_lots": 47338.57,
-      "odd_vol_lots": 747.12,
-      "odd_trades": 21985
-    },
-    {
-      "code": "3059",
-      "name": "華晶科",
-      "market": "上市",
-      "close": 38.05,
-      "avg_value": 58625.28122028526,
-      "avg_lots_per_trade": 1.54,
-      "change_pct": 1.87,
-      "reg_trades": 3155,
-      "reg_vol_lots": 4861.05,
-      "odd_vol_lots": 51.33,
-      "odd_trades": 1559
     },
     {
       "code": "4958",
@@ -9472,11 +9550,11 @@
       "name": "景碩",
       "market": "上市",
       "close": 411.0,
-      "avg_value": 618760.3663945677,
+      "avg_value": 618767.7070105104,
       "avg_lots_per_trade": 1.51,
       "change_pct": -7.95,
-      "reg_trades": 27686,
-      "reg_vol_lots": 41681.26,
+      "reg_trades": 27687,
+      "reg_vol_lots": 41683.26,
       "odd_vol_lots": 499.81,
       "odd_trades": 18057
     },
@@ -9648,6 +9726,19 @@
       "reg_vol_lots": 573.5,
       "odd_vol_lots": 7.64,
       "odd_trades": 75
+    },
+    {
+      "code": "2204",
+      "name": "中華",
+      "market": "上市",
+      "close": 46.65,
+      "avg_value": 69815.36121673005,
+      "avg_lots_per_trade": 1.5,
+      "change_pct": 0.32,
+      "reg_trades": 263,
+      "reg_vol_lots": 393.6,
+      "odd_vol_lots": 4.46,
+      "odd_trades": 85
     },
     {
       "code": "2305",
@@ -10638,19 +10729,6 @@
       "odd_trades": 0
     },
     {
-      "code": "1515",
-      "name": "力山",
-      "market": "上市",
-      "close": 23.3,
-      "avg_value": 34090.26079295154,
-      "avg_lots_per_trade": 1.46,
-      "change_pct": 0.87,
-      "reg_trades": 227,
-      "reg_vol_lots": 332.12,
-      "odd_vol_lots": 3.35,
-      "odd_trades": 37
-    },
-    {
       "code": "2705",
       "name": "六福",
       "market": "上市",
@@ -10794,19 +10872,6 @@
       "odd_trades": 29
     },
     {
-      "code": "2207",
-      "name": "和泰車",
-      "market": "上市",
-      "close": 557.0,
-      "avg_value": 809342.6077586208,
-      "avg_lots_per_trade": 1.45,
-      "change_pct": 0.36,
-      "reg_trades": 464,
-      "reg_vol_lots": 674.21,
-      "odd_vol_lots": 16.21,
-      "odd_trades": 548
-    },
-    {
       "code": "2492",
       "name": "華新科",
       "market": "上市",
@@ -10948,6 +11013,19 @@
       "reg_vol_lots": 616.0,
       "odd_vol_lots": 5.18,
       "odd_trades": 183
+    },
+    {
+      "code": "1707",
+      "name": "葡萄王",
+      "market": "上市",
+      "close": 76.4,
+      "avg_value": 109865.7680672269,
+      "avg_lots_per_trade": 1.44,
+      "change_pct": 1.73,
+      "reg_trades": 119,
+      "reg_vol_lots": 171.13,
+      "odd_vol_lots": 2.51,
+      "odd_trades": 123
     },
     {
       "code": "1786",
@@ -11325,19 +11403,6 @@
       "reg_vol_lots": 852.23,
       "odd_vol_lots": 10.22,
       "odd_trades": 285
-    },
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "market": "上市",
-      "close": 3630.0,
-      "avg_value": 5188983.076011261,
-      "avg_lots_per_trade": 1.43,
-      "change_pct": 0.55,
-      "reg_trades": 6749,
-      "reg_vol_lots": 9647.51,
-      "odd_vol_lots": 509.11,
-      "odd_trades": 33985
     },
     {
       "code": "2486",
@@ -12211,6 +12276,19 @@
       "odd_trades": 8
     },
     {
+      "code": "2345",
+      "name": "智邦",
+      "market": "上市",
+      "close": 1840.0,
+      "avg_value": 2548405.7578720907,
+      "avg_lots_per_trade": 1.39,
+      "change_pct": 0.55,
+      "reg_trades": 5113,
+      "reg_vol_lots": 7081.52,
+      "odd_vol_lots": 285.58,
+      "odd_trades": 9651
+    },
+    {
       "code": "2360",
       "name": "致茂",
       "market": "上市",
@@ -12744,19 +12822,6 @@
       "odd_trades": 77
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "market": "上市",
-      "close": 1840.0,
-      "avg_value": 2519522.3322246135,
-      "avg_lots_per_trade": 1.37,
-      "change_pct": 0.55,
-      "reg_trades": 5111,
-      "reg_vol_lots": 6998.52,
-      "odd_vol_lots": 285.58,
-      "odd_trades": 9651
-    },
-    {
       "code": "2480",
       "name": "敦陽科",
       "market": "上市",
@@ -13212,19 +13277,6 @@
       "odd_trades": 229
     },
     {
-      "code": "1442",
-      "name": "名軒",
-      "market": "上市",
-      "close": 25.45,
-      "avg_value": 34333.49056603773,
-      "avg_lots_per_trade": 1.35,
-      "change_pct": 4.52,
-      "reg_trades": 212,
-      "reg_vol_lots": 286.0,
-      "odd_vol_lots": 3.8,
-      "odd_trades": 61
-    },
-    {
       "code": "2476",
       "name": "鉅祥",
       "market": "上市",
@@ -13665,19 +13717,6 @@
       "reg_vol_lots": 36.0,
       "odd_vol_lots": 1.05,
       "odd_trades": 28
-    },
-    {
-      "code": "2204",
-      "name": "中華",
-      "market": "上市",
-      "close": 46.65,
-      "avg_value": 62247.48091603053,
-      "avg_lots_per_trade": 1.33,
-      "change_pct": 0.32,
-      "reg_trades": 262,
-      "reg_vol_lots": 349.6,
-      "odd_vol_lots": 4.46,
-      "odd_trades": 85
     },
     {
       "code": "2467",
@@ -14434,6 +14473,19 @@
       "odd_trades": 28
     },
     {
+      "code": "2015",
+      "name": "豐興",
+      "market": "上市",
+      "close": 60.6,
+      "avg_value": 79457.76315789475,
+      "avg_lots_per_trade": 1.31,
+      "change_pct": 3.06,
+      "reg_trades": 1520,
+      "reg_vol_lots": 1993.0,
+      "odd_vol_lots": 2.28,
+      "odd_trades": 52
+    },
+    {
       "code": "2248",
       "name": "華勝-KY",
       "market": "上市",
@@ -14744,19 +14796,6 @@
       "reg_vol_lots": 1071.52,
       "odd_vol_lots": 20.38,
       "odd_trades": 876
-    },
-    {
-      "code": "1707",
-      "name": "葡萄王",
-      "market": "上市",
-      "close": 76.4,
-      "avg_value": 99142.5966101695,
-      "avg_lots_per_trade": 1.3,
-      "change_pct": 1.73,
-      "reg_trades": 118,
-      "reg_vol_lots": 153.13,
-      "odd_vol_lots": 2.51,
-      "odd_trades": 123
     },
     {
       "code": "1795",
@@ -15175,19 +15214,6 @@
       "odd_trades": 260
     },
     {
-      "code": "2015",
-      "name": "豐興",
-      "market": "上市",
-      "close": 60.6,
-      "avg_value": 78073.86438446346,
-      "avg_lots_per_trade": 1.29,
-      "change_pct": 3.06,
-      "reg_trades": 1519,
-      "reg_vol_lots": 1957.0,
-      "odd_vol_lots": 2.28,
-      "odd_trades": 52
-    },
-    {
       "code": "2029",
       "name": "盛餘",
       "market": "上市",
@@ -15199,19 +15225,6 @@
       "reg_vol_lots": 111.02,
       "odd_vol_lots": 2.0,
       "odd_trades": 15
-    },
-    {
-      "code": "2107",
-      "name": "厚生",
-      "market": "上市",
-      "close": 27.25,
-      "avg_value": 35107.19478527607,
-      "avg_lots_per_trade": 1.29,
-      "change_pct": 1.49,
-      "reg_trades": 163,
-      "reg_vol_lots": 210.0,
-      "odd_vol_lots": 4.74,
-      "odd_trades": 57
     },
     {
       "code": "2491",
@@ -15916,6 +15929,19 @@
       "odd_trades": 179
     },
     {
+      "code": "2404",
+      "name": "漢唐",
+      "market": "上市",
+      "close": 907.0,
+      "avg_value": 1151693.815047022,
+      "avg_lots_per_trade": 1.27,
+      "change_pct": 0.78,
+      "reg_trades": 957,
+      "reg_vol_lots": 1215.18,
+      "odd_vol_lots": 49.94,
+      "odd_trades": 1921
+    },
+    {
       "code": "2478",
       "name": "大毅",
       "market": "上市",
@@ -16148,19 +16174,6 @@
       "reg_vol_lots": 48.0,
       "odd_vol_lots": 0.02,
       "odd_trades": 4
-    },
-    {
-      "code": "1527",
-      "name": "鑽全",
-      "market": "上市",
-      "close": 25.85,
-      "avg_value": 32497.512142857144,
-      "avg_lots_per_trade": 1.26,
-      "change_pct": 1.17,
-      "reg_trades": 70,
-      "reg_vol_lots": 88.0,
-      "odd_vol_lots": 0.99,
-      "odd_trades": 63
     },
     {
       "code": "1725",
@@ -18529,19 +18542,6 @@
       "odd_trades": 0
     },
     {
-      "code": "2404",
-      "name": "漢唐",
-      "market": "上市",
-      "close": 907.0,
-      "avg_value": 1076998.9341004184,
-      "avg_lots_per_trade": 1.19,
-      "change_pct": 0.78,
-      "reg_trades": 956,
-      "reg_vol_lots": 1135.18,
-      "odd_vol_lots": 49.94,
-      "odd_trades": 1921
-    },
-    {
       "code": "3043",
       "name": "科風",
       "market": "上市",
@@ -18553,6 +18553,19 @@
       "reg_vol_lots": 71.5,
       "odd_vol_lots": 1.91,
       "odd_trades": 45
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "market": "上市",
+      "close": 6760.0,
+      "avg_value": 8040721.851528385,
+      "avg_lots_per_trade": 1.19,
+      "change_pct": -1.96,
+      "reg_trades": 2290,
+      "reg_vol_lots": 2723.85,
+      "odd_vol_lots": 103.31,
+      "odd_trades": 12736
     },
     {
       "code": "3450",
@@ -18787,19 +18800,6 @@
       "reg_vol_lots": 125.0,
       "odd_vol_lots": 0.93,
       "odd_trades": 52
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "market": "上市",
-      "close": 6760.0,
-      "avg_value": 7985169.523809523,
-      "avg_lots_per_trade": 1.18,
-      "change_pct": -1.96,
-      "reg_trades": 2289,
-      "reg_vol_lots": 2703.85,
-      "odd_vol_lots": 103.31,
-      "odd_trades": 12736
     },
     {
       "code": "3563",
@@ -21549,11 +21549,11 @@
       "name": "台光電",
       "market": "上市",
       "close": 3780.0,
-      "avg_value": 4110994.1896938016,
+      "avg_value": 4115615.644599303,
       "avg_lots_per_trade": 1.09,
       "change_pct": -5.74,
-      "reg_trades": 4017,
-      "reg_vol_lots": 4368.75,
+      "reg_trades": 4018,
+      "reg_vol_lots": 4374.75,
       "odd_vol_lots": 274.29,
       "odd_trades": 22991
     },
@@ -21818,6 +21818,19 @@
       "odd_trades": 1
     },
     {
+      "code": "3533",
+      "name": "嘉澤",
+      "market": "上市",
+      "close": 1770.0,
+      "avg_value": 1908555.2222880851,
+      "avg_lots_per_trade": 1.08,
+      "change_pct": 2.61,
+      "reg_trades": 1687,
+      "reg_vol_lots": 1819.06,
+      "odd_vol_lots": 74.0,
+      "odd_trades": 2648
+    },
+    {
       "code": "4439",
       "name": "冠星-KY",
       "market": "上市",
@@ -22065,19 +22078,6 @@
       "odd_trades": 6
     },
     {
-      "code": "3533",
-      "name": "嘉澤",
-      "market": "上市",
-      "close": 1770.0,
-      "avg_value": 1898139.1814946618,
-      "avg_lots_per_trade": 1.07,
-      "change_pct": 2.61,
-      "reg_trades": 1686,
-      "reg_vol_lots": 1808.06,
-      "odd_vol_lots": 74.0,
-      "odd_trades": 2648
-    },
-    {
       "code": "4588",
       "name": "玖鼎電力",
       "market": "上市",
@@ -22102,6 +22102,19 @@
       "reg_vol_lots": 130.02,
       "odd_vol_lots": 5.6,
       "odd_trades": 106
+    },
+    {
+      "code": "7749",
+      "name": "意騰-KY",
+      "market": "上市",
+      "close": 236.5,
+      "avg_value": 254237.5,
+      "avg_lots_per_trade": 1.07,
+      "change_pct": -3.47,
+      "reg_trades": 80,
+      "reg_vol_lots": 86.0,
+      "odd_vol_lots": 2.81,
+      "odd_trades": 161
     },
     {
       "code": "3438",
@@ -23506,19 +23519,6 @@
       "reg_vol_lots": 12.0,
       "odd_vol_lots": 0.27,
       "odd_trades": 22
-    },
-    {
-      "code": "7749",
-      "name": "意騰-KY",
-      "market": "上市",
-      "close": 236.5,
-      "avg_value": 236500.0,
-      "avg_lots_per_trade": 1.0,
-      "change_pct": -3.47,
-      "reg_trades": 79,
-      "reg_vol_lots": 79.0,
-      "odd_vol_lots": 2.81,
-      "odd_trades": 161
     },
     {
       "code": "7760",
